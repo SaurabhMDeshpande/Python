@@ -4,6 +4,9 @@
 env = input("Enter your environment name: ")
 print("The environment name is ", env)
 #addition
-a= input("Enter first number: ")
-b= input("Enter second number: ")
-print("The addition is ", int(a)+int(b))
+#typecasting
+a= int(input("Enter first number: "))
+b= int(input("Enter second number: "))
+print("The addition is ", a+b)  
+# generally prod deplloyment is done before friday not on friday
+

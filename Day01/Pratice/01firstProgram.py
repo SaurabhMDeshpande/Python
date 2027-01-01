@@ -10,7 +10,8 @@ print("the addition is ",a+b)
 # integer, float, string, boolean
 print(type(a))
 print(type(b)) 
-# on terminal  it is called as interactive shell
+# on terminal  it is called as interactive shell or we say Read-Eval-Print Loop.
 #python3
+
 
 
